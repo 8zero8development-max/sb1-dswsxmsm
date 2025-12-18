@@ -80,7 +80,7 @@ export function MapView({ locations, pois, onMapMove, onSearchPOIs, poiSettings,
 
     if (validLocations.length === 0) return;
 
-    const getMarkerIcon = (location: MapLocation) => {
+    const getMarkerIcon = () => {
       return L.icon({
         iconUrl: '/5c200626-2df2-41c3-9cd7-afc11d15b1c5.png',
         iconSize: [40, 50],
@@ -94,7 +94,7 @@ export function MapView({ locations, pois, onMapMove, onSearchPOIs, poiSettings,
 
       validLocations.forEach(location => {
         const marker = L.marker([location.latitude, location.longitude], {
-          icon: getMarkerIcon(location)
+          icon: getMarkerIcon()
         });
 
         let popupContent = `

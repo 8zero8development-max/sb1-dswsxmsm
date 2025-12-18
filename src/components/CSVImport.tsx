@@ -18,7 +18,7 @@ interface ColumnMapping {
 export function CSVImport({ onClose, onSuccess, dataView }: CSVImportProps) {
   const [file, setFile] = useState<File | null>(null);
   const [headers, setHeaders] = useState<string[]>([]);
-  const [previewData, setPreviewData] = useState<any[]>([]);
+  const [previewData, setPreviewData] = useState<Record<string, unknown>[]>([]);
   const [mapping, setMapping] = useState<ColumnMapping>({});
   const [isProcessing, setIsProcessing] = useState(false);
   const [progress, setProgress] = useState(0);
@@ -94,12 +94,12 @@ export function CSVImport({ onClose, onSuccess, dataView }: CSVImportProps) {
       header: true,
       complete: async (results) => {
         try {
-          const rows = results.data as any[];
+          const rows = results.data as Record<string, string>[];
           const total = rows.length;
           const BATCH_SIZE = 100;
           const postcodeCache = new Map<string, { latitude: number; longitude: number }>();
 
-          let recordBatch: any[] = [];
+          let recordBatch: Record<string, unknown>[] = [];
           let processedCount = 0;
           let skippedCount = 0;
 

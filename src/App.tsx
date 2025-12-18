@@ -60,6 +60,7 @@ function App() {
   useEffect(() => {
     loadData();
     loadLastSync();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [dataView, filters]);
 
   useEffect(() => {
@@ -751,7 +752,7 @@ function App() {
                   <label className="block text-sm font-medium mb-1 dark:text-gray-200">Data Source</label>
                   <select
                     value={filters.dataSource}
-                    onChange={(e) => setFilters({ ...filters, dataSource: e.target.value as any })}
+                    onChange={(e) => setFilters({ ...filters, dataSource: e.target.value as 'quickbooks' | 'csv' | 'both' })}
                     className="w-full px-3 py-2 border dark:border-gray-700 rounded-lg focus:ring-2 focus:ring-blue-500 dark:bg-gray-800 dark:text-white"
                   >
                     <option value="both">All Sources</option>

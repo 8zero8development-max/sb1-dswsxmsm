@@ -46,6 +46,7 @@ export function Settings({ onClose, poiSettings, onPOISettingsChange }: Settings
       loadSettings();
       checkQuickBooksConnection();
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [user]);
 
   const loadSettings = async () => {

@@ -99,9 +99,17 @@ Deno.serve(async (req: Request) => {
 
       const data = await response.json();
 
+      interface OSMElement {
+        type: string;
+        id: number;
+        lat: number;
+        lon: number;
+        tags: Record<string, string>;
+      }
+
       const pois: POIResult[] = data.elements
-        .filter((element: any) => element.type === 'node' && element.tags?.name)
-        .map((element: any) => {
+        .filter((element: OSMElement) => element.type === 'node' && element.tags?.name)
+        .map((element: OSMElement) => {
           const typeTag = types.find(type => {
             const [key, value] = type.split('=');
             return element.tags[key] === value;
