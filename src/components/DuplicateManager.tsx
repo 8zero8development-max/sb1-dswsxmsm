@@ -22,7 +22,6 @@ interface DuplicateManagerProps {
 export function DuplicateManager({ onClose, onMergeComplete }: DuplicateManagerProps) {
   const [duplicateGroups, setDuplicateGroups] = useState<DuplicateGroup[]>([]);
   const [isLoading, setIsLoading] = useState(true);
-  const [selectedGroups, setSelectedGroups] = useState<Set<number>>(new Set());
   const [isMerging, setIsMerging] = useState(false);
   const [customers, setCustomers] = useState<Map<string, Customer>>(new Map());
 
@@ -216,7 +215,7 @@ function DuplicateGroupCard({
       </div>
 
       <div className="space-y-3">
-        {group.customer_ids.map((id, idx) => {
+        {group.customer_ids.map((id) => {
           const customer = customers.get(id);
           if (!customer) return null;
 

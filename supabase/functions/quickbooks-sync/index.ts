@@ -129,7 +129,7 @@ Deno.serve(async (req: Request) => {
     const customers = customersData.QueryResponse?.Customer || [];
     const invoices = invoicesData.QueryResponse?.Invoice || [];
 
-    const { data: geocodeFunction } = await supabase.functions.invoke('geocode-address');
+    await supabase.functions.invoke('geocode-address');
 
     for (const customer of customers as QuickBooksCustomer[]) {
       const postcode = customer.BillAddr?.PostalCode;

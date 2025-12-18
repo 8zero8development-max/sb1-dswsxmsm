@@ -14,6 +14,7 @@ export interface Customer {
   latitude?: number;
   longitude?: number;
   data_source: 'quickbooks' | 'csv';
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   metadata?: Record<string, any>;
   created_at: string;
   updated_at: string;
@@ -33,6 +34,7 @@ export interface Invoice {
   latitude?: number;
   longitude?: number;
   data_source: 'quickbooks' | 'csv';
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   metadata?: Record<string, any>;
   created_at: string;
   updated_at: string;
@@ -52,6 +54,7 @@ export interface SalesOrder {
   latitude?: number;
   longitude?: number;
   data_source: 'quickbooks' | 'csv';
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   metadata?: Record<string, any>;
   created_at: string;
   updated_at: string;
@@ -70,6 +73,7 @@ export interface Install {
   latitude?: number;
   longitude?: number;
   data_source: 'quickbooks' | 'csv';
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   metadata?: Record<string, any>;
   created_at: string;
   updated_at: string;
@@ -83,6 +87,7 @@ export interface SyncLog {
   error_message?: string;
   started_at: string;
   completed_at?: string;
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   metadata?: Record<string, any>;
 }
 
@@ -93,6 +98,7 @@ export interface UserSettings {
   sync_mode: SyncMode;
   sync_interval_hours: number;
   quickbooks_connected: boolean;
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   preferences?: Record<string, any>;
   created_at: string;
   updated_at: string;

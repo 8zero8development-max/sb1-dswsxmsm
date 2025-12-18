@@ -91,7 +91,7 @@ async function importCustomers(csvPath: string) {
       skipEmptyLines: true,
       complete: async (results) => {
         try {
-          const rows = results.data as any[];
+          const rows = results.data as Record<string, string>[];
           console.log(`Found ${rows.length} customers to import`);
 
           let imported = 0;
@@ -101,7 +101,7 @@ async function importCustomers(csvPath: string) {
 
           const postcodeCache = new Map<string, { latitude: number; longitude: number }>();
           const BATCH_SIZE = 100;
-          const customerBatch: any[] = [];
+          const customerBatch: Record<string, unknown>[] = [];
 
           for (let i = 0; i < rows.length; i++) {
             const row = rows[i];
