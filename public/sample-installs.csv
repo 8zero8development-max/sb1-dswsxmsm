@@ -1,0 +1,11 @@
+customer_name,install_date,product_service,technician,status,notes,address,postcode
+Tech Solutions Ltd,2024-01-15,Fiber Optic Internet,John Smith,Completed,Standard installation completed successfully,123 Oxford Street London,W1D 2HX
+ABC Manufacturing,2024-01-20,Security System,Sarah Johnson,Completed,Full CCTV system with 8 cameras,456 Birmingham Road Birmingham,B1 2JP
+Home Services Co,2024-01-25,Solar Panels,Mike Williams,In Progress,Installation in progress - 60% complete,789 Manchester Way Manchester,M1 1AE
+Digital Retail Ltd,2024-02-01,Point of Sale System,Emma Brown,Scheduled,Installation scheduled for next week,321 High Street Edinburgh,EH1 1SR
+Green Energy Ltd,2024-02-05,Electric Vehicle Charger,Tom Davies,Completed,Level 2 charger installed in car park,654 Queens Road Bristol,BS1 4HP
+Property Developers,2024-02-10,Smart Building System,Lisa Wilson,In Progress,IoT sensors being installed,987 Cambridge Street Cambridge,CB1 1PT
+Retail Chain UK,2024-02-15,Wi-Fi Mesh Network,James Taylor,Scheduled,Waiting for equipment delivery,147 George Street Glasgow,G1 1RD
+Logistics Hub,2024-02-20,Warehouse Management System,Anna Clark,Completed,Full system integration completed,258 Newcastle Road Newcastle,NE1 4EP
+Medical Center,2024-02-25,Telehealth Equipment,David Lee,Scheduled,Pre-installation survey completed,369 Park Lane London,SW1A 1AA
+Education Trust,2024-03-01,Interactive Whiteboards,Sophie Martin,In Progress,5 of 10 classrooms completed,741 University Ave Leeds,LS2 9JT

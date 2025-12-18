@@ -1,0 +1,6 @@
+customer_name,order_number,order_date,delivery_date,total_amount,status,address,postcode
+Acme Corp,ORD-001,2024-03-01,2024-03-15,2300.00,Shipped,"123 High Street, London",SW1A 1AA
+Tech Solutions Ltd,ORD-002,2024-03-05,2024-03-20,4500.50,Pending,"45 Market Street, Manchester",M1 1AE
+Green Energy Co,ORD-003,2024-03-08,2024-03-22,1750.00,Delivered,"78 Princes Street, Edinburgh",EH2 2ER
+Digital Dynamics,ORD-004,2024-03-12,2024-03-26,6800.00,Shipped,"12 Bull Ring, Birmingham",B5 4BU
+Smart Systems,ORD-005,2024-03-15,2024-03-29,3200.75,Pending,"34 Briggate, Leeds",LS1 6HB
